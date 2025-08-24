@@ -1,0 +1,12 @@
+/**
+ * Theme Name: Blocksy Child
+ * Description: Blocksy Child theme
+ * Author: Creative Themes
+ * Template: blocksy
+ * Text Domain: blocksy
+ */
+
+/* Import CSS Variables and Components */
+@import url('./assets/styles/variables.css');
+@import url('./assets/styles/components.css');
+@import url('./assets/styles/utilities.css');

@@ -1,0 +1,19 @@
+{
+  "name": "blocksy-child/hero-section",
+  "title": "Hero Section",
+  "description": "A customizable hero section block",
+  "category": "content",
+  "icon": "cover-image",
+  "keywords": ["hero", "banner", "header"],
+  "supports": {
+    "align": ["wide", "full"],
+    "anchor": true
+  },
+  "textdomain": "blocksy-child",
+  "style": "file:./block.css",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "template.php"
+  },
+  "blockVersion": 2
+}

@@ -1,0 +1,66 @@
+.wp-block-blocksy-child-hero-section {
+  padding: var(--spacing-16) var(--spacing-4);
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+  color: hsl(var(--primary-foreground));
+  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+}
+
+.wp-block-blocksy-child-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.1);
+  pointer-events: none;
+}
+
+.wp-block-blocksy-child-hero-section .hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wp-block-blocksy-child-hero-section h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 700;
+  margin-bottom: var(--spacing-4);
+  line-height: 1.2;
+}
+
+.wp-block-blocksy-child-hero-section p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Alignment Support */
+.wp-block-blocksy-child-hero-section.alignwide {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1200px;
+}
+
+.wp-block-blocksy-child-hero-section.alignfull {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  max-width: none;
+  width: 100vw;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .wp-block-blocksy-child-hero-section {
+    padding: var(--spacing-12) var(--spacing-3);
+  }
+  
+  .wp-block-blocksy-child-hero-section p {
+    font-size: 1rem;
+  }
+}

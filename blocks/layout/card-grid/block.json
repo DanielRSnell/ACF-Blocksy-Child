@@ -1,0 +1,19 @@
+{
+  "name": "blocksy-child/card-grid",
+  "title": "Card Grid",
+  "description": "A responsive grid of cards",
+  "category": "layout",
+  "icon": "grid-view",
+  "keywords": ["card", "grid", "layout"],
+  "supports": {
+    "align": ["wide", "full"],
+    "anchor": true
+  },
+  "textdomain": "blocksy-child",
+  "style": "file:./block.css",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "template.php"
+  },
+  "blockVersion": 2
+}

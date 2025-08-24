@@ -1,0 +1,55 @@
+.wp-block-blocksy-child-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-6);
+  padding: var(--spacing-4);
+}
+
+.wp-block-blocksy-child-card-grid .card-item {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: var(--spacing-6);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.wp-block-blocksy-child-card-grid .card-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.wp-block-blocksy-child-card-grid .card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-2);
+  color: hsl(var(--foreground));
+}
+
+.wp-block-blocksy-child-card-grid .card-description {
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+/* Alignment Support */
+.wp-block-blocksy-child-card-grid.alignwide {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1200px;
+}
+
+.wp-block-blocksy-child-card-grid.alignfull {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  max-width: none;
+  width: 100vw;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .wp-block-blocksy-child-card-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+    padding: var(--spacing-3);
+  }
+}
